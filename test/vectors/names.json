@@ -1,0 +1,183 @@
+{
+  "description": "Document names to file names, conflict copy names, and app folder names, as SPEC.md defines them. A port must produce exactly these and refuse every invalid entry.",
+  "names": [
+    {
+      "name": "workspace-main.json",
+      "file": "workspace-main%2Ejson"
+    },
+    {
+      "name": "workspaces.json",
+      "file": "workspaces%2Ejson"
+    },
+    {
+      "name": "Work",
+      "file": "%57ork"
+    },
+    {
+      "name": "work",
+      "file": "work"
+    },
+    {
+      "name": "Jazz",
+      "file": "%4Aazz"
+    },
+    {
+      "name": "ZEBRA",
+      "file": "%5A%45%42%52%41"
+    },
+    {
+      "name": "odd name/with:marks",
+      "file": "odd%20name%2Fwith%3Amarks"
+    },
+    {
+      "name": "100% sure",
+      "file": "100%25%20sure"
+    },
+    {
+      "name": "café ☕",
+      "file": "caf%C3%A9%20%E2%98%95"
+    },
+    {
+      "name": "emoji 🎵 track",
+      "file": "emoji%20%F0%9F%8E%B5%20track"
+    },
+    {
+      "name": "it's (fine)!",
+      "file": "it's%20(fine)!"
+    },
+    {
+      "name": "a*b",
+      "file": "a%2Ab"
+    },
+    {
+      "name": "desktop.ini",
+      "file": "desktop%2Eini"
+    },
+    {
+      "name": ".lock",
+      "file": "%2Elock"
+    },
+    {
+      "name": "_vti_cnf",
+      "file": "%5Fvti%5Fcnf"
+    },
+    {
+      "name": "my_notes.txt",
+      "file": "my%5Fnotes%2Etxt"
+    },
+    {
+      "name": "con",
+      "file": "%63on"
+    },
+    {
+      "name": "NUL",
+      "file": "%4E%55%4C"
+    },
+    {
+      "name": "com0",
+      "file": "%63om0"
+    },
+    {
+      "name": "lpt9",
+      "file": "%6Cpt9"
+    },
+    {
+      "name": "forms",
+      "file": "%66orms"
+    },
+    {
+      "name": "con.txt",
+      "file": "con%2Etxt"
+    },
+    {
+      "name": "conx",
+      "file": "conx"
+    },
+    {
+      "name": "~$draft",
+      "file": "~%24draft"
+    },
+    {
+      "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "file": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    }
+  ],
+  "invalid": [
+    {
+      "name": "",
+      "why": "empty"
+    },
+    {
+      "name": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "why": "236 characters once encoded, over 235"
+    },
+    {
+      "name": "a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.a.",
+      "why": "79 dots encode to 3 characters each: 316 characters"
+    },
+    {
+      "name": "éééééééééééééééééééééééééééééééééééééééééééééééééé",
+      "why": "300 characters once encoded"
+    },
+    {
+      "name": "\ud800",
+      "why": "a lone UTF-16 surrogate"
+    }
+  ],
+  "copies": [
+    {
+      "name": "doc",
+      "content": "a",
+      "updatedAt": 2000000,
+      "copy": "doc (conflicted copy 1970-01-01 00.33.20 ca978112)"
+    },
+    {
+      "name": "Work notes",
+      "content": "{\"panels\":3}",
+      "updatedAt": 1793415247000,
+      "copy": "Work notes (conflicted copy 2026-10-31 02.54.07 b540cda3)"
+    },
+    {
+      "name": "café ☕",
+      "content": "bytes 🎵",
+      "updatedAt": 1793415247999,
+      "copy": "café ☕ (conflicted copy 2026-10-31 02.54.07 4a5cb935)"
+    }
+  ],
+  "folders": {
+    "valid": [
+      "phonux",
+      "browser",
+      "player",
+      "a",
+      "0-x",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "conx",
+      "formsx"
+    ],
+    "invalid": [
+      "",
+      "Free",
+      "a/b",
+      "-x",
+      "a b",
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "tombstones",
+      "keys",
+      "pairing",
+      "devices",
+      "streams",
+      "members",
+      "forms",
+      "con",
+      "nul",
+      "com0",
+      "lpt9",
+      "moved",
+      "pool",
+      "areas",
+      "files",
+      "files-list"
+    ]
+  }
+}

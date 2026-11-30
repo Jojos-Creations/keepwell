@@ -1,0 +1,124 @@
+{
+  "description": "Tiamat Drive sealed names and bodies, as SPEC.md \"Tiamat Drive\" defines them, under the account key of account.json. A port must produce exactly these names and, with the nonce given, these bodies; must open the uncounted body 0.2 wrote; must refuse every negative body; and must keep exactly the clear paths unsealed.",
+  "accountKey": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+  "nonce": "000102030405060708090a0b",
+  "names": [
+    {
+      "path": "player/README - DO NOT DELETE.txt",
+      "sealed": "cBcU5e0APSf8JjHVYfj8vWETQ9Z7zqMkrohm6wezqlt55kUz_35xEX6d773tIT5toF--J9cqeWJESuOc-UYUK6SVqO3NSDb9tF8FvuzkEiE"
+    },
+    {
+      "path": "devices/ab3_x-q.json",
+      "sealed": "PX24gWTlWr0_rJ7mwK_4Y0EBWshofgvBPfeqQkTr3AEQbsHPESgODQJ394cP3ZF0"
+    },
+    {
+      "path": "player/tombstones/Ab3_x-Q.jsonl",
+      "sealed": "vQPcfgejZr1Samot-m23i34b4dGuJPd_JUf0xDxSZVaYbJrH8B7MVYs-YvfLmR3r"
+    },
+    {
+      "path": "player/streams/user-state/ab3_x-q/incremental/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sealed": "PESwV-rBvULrHOGiz6wY3EIim6CwjFIN7eVAhfbs6l1mOpgDZjXxdXysxh9OXswNIOeMjS3xH4S7V3ljaLJB7iAVegmSjVME5Yyjl0KG6asVBbQ6iZsP_OjUosR1A66C_dP-8iVyjYILYwJtTSsBOsGLfNPTA_MSFlPmG7uAHKBVhz3rbi2B6NgdhYtHsK5a"
+    },
+    {
+      "path": "player/%4Aazz",
+      "sealed": "82LeHqiL_himYsG8JFX9e-lOY_3wsCZkdi1Ag3t-cuAK4BxH9XgNaeW0GN6h6LDb"
+    },
+    {
+      "path": "player/aaaaaaaaaaaaaaaaaaaaaaaa",
+      "sealed": "JzE6Il0BihhExbxuPqVwAAAQc-JGXmv_8CkurRdZYz8zteHUL869Hd1TSiLk50KR"
+    },
+    {
+      "path": "player/aaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sealed": "CFMUBFgl8P0us9L3X3rfbrRb7_5L4ftMC-cgu0qvSzOWuKalSK86EbKMetu6uHyk0LnC75Hph-e_AZuqyfF66fp0QFfs9alJdcAe_evmYq4"
+    },
+    {
+      "path": "phonux/caf%C3%A9 é",
+      "sealed": "YpFIDuShWbaz6M9OY-TPmJiSfGHVZ7zO-bl1jNQ_0TCbqnZsOLsJFXuVoaAV464V"
+    }
+  ],
+  "bodies": [
+    {
+      "path": "player/%4Aazz",
+      "modifiedAt": 1767225600000,
+      "counter": 1767225600123,
+      "content": "{\"tracks\":[1,2,3]}",
+      "sealed": "030000019b76daa87b000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b722dbeca5d8fd5bedb6010d4030906a6ff"
+    },
+    {
+      "path": "player/streams/user-state/ab3_x-q/incremental/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "modifiedAt": 1767225600000,
+      "counter": 0,
+      "content": "",
+      "sealed": "030000000000000000000102030405060708090a0b56a203f6a6a8bf6995ac3aca1e6804dc"
+    },
+    {
+      "path": "devices/ab3_x-q.json",
+      "modifiedAt": 1,
+      "counter": 9007199254740991,
+      "content": "roster entry",
+      "sealed": "03001fffffffffffff000102030405060708090a0b9989fba66da4b56e359276f1c018de215683ef4cb3a1084c9eaed3ae"
+    }
+  ],
+  "unCounted": {
+    "path": "player/%4Aazz",
+    "modifiedAt": 1767225600000,
+    "content": "{\"tracks\":[1,2,3]}",
+    "sealed": "01000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b724f1cae07746f41c805869c7288554db0"
+  },
+  "negative": [
+    {
+      "why": "moved to another path",
+      "path": "player/jazz",
+      "modifiedAt": 1767225600000,
+      "sealed": "030000019b76daa87b000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b722dbeca5d8fd5bedb6010d4030906a6ff"
+    },
+    {
+      "why": "edit time changed",
+      "path": "player/%4Aazz",
+      "modifiedAt": 1767225600001,
+      "sealed": "030000019b76daa87b000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b722dbeca5d8fd5bedb6010d4030906a6ff"
+    },
+    {
+      "why": "counter raised",
+      "path": "player/%4Aazz",
+      "modifiedAt": 1767225600000,
+      "sealed": "030000019b76daa87c000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b722dbeca5d8fd5bedb6010d4030906a6ff"
+    },
+    {
+      "why": "unknown version byte",
+      "path": "player/%4Aazz",
+      "modifiedAt": 1767225600000,
+      "sealed": "040000019b76daa87b000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc2b7b722dbeca5d8fd5bedb6010d4030906a6ff"
+    },
+    {
+      "why": "too short for a tag",
+      "path": "player/%4Aazz",
+      "modifiedAt": 1767225600000,
+      "sealed": "030000019b76daa87b000102030405060708090a0b90c4fca069b5fe7879dc5fb90395bc"
+    }
+  ],
+  "clear": [
+    "keys/account.json",
+    "keys/recovery.sealed",
+    "pairing/16786d4e5ef74411.req",
+    "pairing/16786d4e5ef74411.grant",
+    "pairing/invite-16786d4e5ef74411.req",
+    "pairing/invite-16786d4e5ef74411.grant",
+    "keys/retired/abababababababababababababababab.json",
+    "keys/handover/abababababababababababababababab/ab3_x-q.json",
+    "keys/files-key.json",
+    "files-list/abababababababababababababababab"
+  ],
+  "sealed": [
+    "devices/ab3_x-q.json",
+    "player/keys/account.json",
+    "pairing/16786D4E5EF74411.req",
+    "pairing/invite-16786D4E5EF74411.req",
+    "pairing/invited-16786d4e5ef74411.req",
+    "keys/devices.json",
+    "player/streams/user-state/ab3_x-q/incremental/e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "keys/files-key.jsonx",
+    "files-list/ABABABABABABABABABABABABABABABAB",
+    "player/files-list/abababababababababababababababab"
+  ]
+}

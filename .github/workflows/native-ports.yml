@@ -1,0 +1,80 @@
+name: Native ports
+
+# The Swift and Kotlin ports are held to the TypeScript package by test/vectors, so they run when either side moves.
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "swift/**"
+      - "kotlin/**"
+      - "Package.swift"
+      - "test/vectors/**"
+      # The Kotlin interop test runs the TypeScript desktop against a fake Tiamat server.
+      - "src/**"
+      - "test/interop/**"
+      - "test/tiamatServer.ts"
+      - "package-lock.json"
+      - ".github/workflows/native-ports.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  swift:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    container: swift:6.1-noble
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      # The interop tests run the TypeScript desktop with Node.
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+      - run: npm ci
+      - name: Test
+        # The container's default shell is sh, which has no pipefail.
+        shell: bash
+        run: |
+          set -euo pipefail
+          swift test 2>&1 | tee swift-test.log
+          # Zero tests also exits 0, so the run must name every test case as passed.
+          passed=$(grep -cE "Test Case .* passed" swift-test.log || true)
+          echo "passed: $passed"
+          test "$passed" -ge 20
+
+  kotlin:
+    if: github.event_name != 'pull_request' || !github.event.pull_request.draft
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-java@cf277c60eb25467037889841efdb72551f06f6c3 # v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version: "22"
+          cache: npm
+      - run: npm ci
+      - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
+        with:
+          gradle-version: "8.14.3"
+      - name: Test
+        working-directory: kotlin
+        run: |
+          set -euo pipefail
+          gradle test --no-daemon
+          tests=$(grep -ho 'tests="[0-9]*"' build/test-results/test/*.xml | grep -o '[0-9]*' | paste -sd+ | bc)
+          echo "tests: $tests"
+          test "$tests" -ge 18

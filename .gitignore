@@ -1,0 +1,13 @@
+node_modules/
+dist/
+kotlin/build/
+kotlin/.gradle/
+kotlin/.kotlin/
+.build/
+.swiftpm/
+Package.resolved
+test/phone/ios/*.xcodeproj/
+test/phone/android/.gradle/
+test/phone/android/build/
+test/phone/android/app/build/
+test/phone/android/local.properties

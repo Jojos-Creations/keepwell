@@ -1,0 +1,48 @@
+{
+  "note": "An owner shares collection 00112233445566778899aabbccddeeff with guest-account as an editor. accountKey is the guest's account key, whose sharing key opens the grant. Signatures are ECDSA, so a reader verifies them and does not reproduce them; the owner and write keys are given only so the vector can be made again.",
+  "id": "00112233445566778899aabbccddeeff",
+  "accountKey": "0808080808080808080808080808080808080808080808080808080808080808",
+  "to": "dC2fdbqlNzahxFp7MDQ72yqea2x8yiaoYCD0UIBwxmo",
+  "owner": {
+    "d": "PsvHEkDaALE9KLrWwqx-2s_P5-qHHiubI4PPgYO9HFI",
+    "key": "BLxTTAeai1Egi0u3gPj0jELjTXwF0AwrIonPqhbwHU3wUbnRDLQY38yaiywnXWeenhbfohIp7hFB5p_61guq-ww"
+  },
+  "writing": {
+    "generation": 2,
+    "d": "pc8I6euXE79S_kF8r-9Xtnzkph-_YHm35qZsoGQnOvs",
+    "key": "BPjXqnQDdrBmvdkYUWy4mp5SDjn7UF5Qu_pw26qgvZNJYZuUa3NHA1HIlZuibYFPHChhyMOJKPCMJCV_uwgkhV4"
+  },
+  "reading": {
+    "generation": 3,
+    "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+    "keyId": "985cc0217cac2dd67800b3c8e5d6fdba"
+  },
+  "earlier": [
+    {
+      "generation": 1,
+      "key": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0efeeedecebeae9e8e7e6e5e4e3e2e1e0"
+    }
+  ],
+  "record": {
+    "path": "record/3",
+    "text": "{\"format\":1,\"id\":\"00112233445566778899aabbccddeeff\",\"generation\":3,\"owner\":{\"account\":\"owner-account\",\"key\":\"BLxTTAeai1Egi0u3gPj0jELjTXwF0AwrIonPqhbwHU3wUbnRDLQY38yaiywnXWeenhbfohIp7hFB5p_61guq-ww\"},\"reading\":{\"generation\":3,\"keyId\":\"985cc0217cac2dd67800b3c8e5d6fdba\"},\"earlier\":{\"nonce\":\"nDxIya9Rgl_iDfzG\",\"sealed\":\"LF5CoD3nWL86cvM1V9jVRYYmhAvVmVMANPylxIvk0j_NyJfi-KoFDsJ8fOqzgy-oezpjkuTtYuo\"},\"writing\":{\"generation\":2,\"key\":\"BPjXqnQDdrBmvdkYUWy4mp5SDjn7UF5Qu_pw26qgvZNJYZuUa3NHA1HIlZuibYFPHChhyMOJKPCMJCV_uwgkhV4\"},\"people\":[{\"account\":\"guest-account\",\"role\":\"edit\",\"to\":\"dC2fdbqlNzahxFp7MDQ72yqea2x8yiaoYCD0UIBwxmo\"}],\"kept\":[\"aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa\"],\"signature\":\"TtkDG5KK10CZd5xlADIDZKH6OIimdkCguLw0PUfSkTfyHgGghIT_D45FikjigMG5SvnilVsll1i3fGLcKQjd2A\"}"
+  },
+  "entry": {
+    "path": "e/ba85fff871f4e7afd8e723f39c252e8b01aa78655fd2e1ef3079ce6343e51243",
+    "text": "{\"format\":1,\"id\":\"00112233445566778899aabbccddeeff\",\"w\":2,\"r\":3,\"nonce\":\"s2ZeePlLAAyF_9nO\",\"sealed\":\"Dc5mo5FN0z9itbpebhQWnlZtq0j_X-x3b7_5dBZfgHEMcXqi68_aYxvuhViClJ8\",\"signature\":\"FGiD5aWsWO8qDGIofcUPFGu7bjlRZnrXVxQ3WydsMVVXEds4-mNEVHlgb4804iV0T-fu1nJJcjuVb2JkwJpzGg\"}",
+    "body": "{\"page\":\"https://example.org/\"}"
+  },
+  "grant": {
+    "path": "grants/3/guest-account",
+    "text": "{\"format\":1,\"id\":\"00112233445566778899aabbccddeeff\",\"generation\":3,\"role\":\"edit\",\"to\":\"dC2fdbqlNzahxFp7MDQ72yqea2x8yiaoYCD0UIBwxmo\",\"enc\":\"u9Hvjml86jk4iqSM7pSIdmvwBYzRc2HdIYNNBqBZKlk\",\"sealed\":\"Z0bPwKtexcWfGh-Z1CR_aJc5E-wQkCVqxWfvv8qPjv8-yEtO4PtuWjPSVcrCOWwV_KbGkIjKLAvmKboIgwkePbzN98wGJagYkCMIIgw2sTeM7FUtdtZF5PDLsS7fMHZcZ-6FVWlXb331cowo0m6Mw1v7MqxRIvl0jLbtdxCM87QX0-8NY67tBIUWqDgE3BBErSsbY-bunHeg1cvDRqx4LXqPUsX-6VHg_g-tO9DzYmdUxUU2FD_oJf_G6LfDaiN9-U6-LpEGh7VxiBX350fI6Tv-msLJavrL130OsfCiU0Rtx4zq1lF0jMN6WClWEWFsc6CDwgYWnxHY8IyrkDJ0rbxKdHH-_03rW5PTJ6xucyzmXvQyMxYUU0Pr1uvE964JmEAwbQWxJooLgz2nb4b_y2sYS-hqiK_Hg2BfRspDuXSkX_uyLk434yVkOsxwY7BfUKEmm4F4uAKB6At7rNO_83A_EHIqfkzcPD2b20-AwTy2luTV1fo1X8Cn7sa5jHpUAZiMDqygQUOFvAFRk1QKN-_zdTrUUhk-vZp2y3a8AcuZiRY1Y6S0xiLlr2RhmUm7RDL_MQjNOPU30vPfyRoD6XRDgUsh8SHClTCQih9nRDtXj6EW85LPETsROqX1uh_gkAo-o4F6GTlLROYVsf5bNADYHIPxlGYJtZ7xOeh5OLshHQsEoI9YQwHZax0YCKfQgqzV5DbjK3xNgQ\"}"
+  },
+  "write": {
+    "id": "00112233445566778899aabbccddeeff",
+    "generation": 2,
+    "op": "put",
+    "name": "e/ba85fff871f4e7afd8e723f39c252e8b01aa78655fd2e1ef3079ce6343e51243",
+    "hash": "ba85fff871f4e7afd8e723f39c252e8b01aa78655fd2e1ef3079ce6343e51243",
+    "rev": "",
+    "signature": "W16bjVwjQCCffehkaDdW9euxgdnR3Jnc9UvdUeAzdEDPHxFikzZ85SGYT5kEgzrzp7g5vAisQfs1U1UBCVZIug"
+  }
+}

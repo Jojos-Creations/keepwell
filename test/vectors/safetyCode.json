@@ -1,0 +1,16 @@
+{
+  "description": "Safety codes (SPEC.md \"Safety codes\"). Each key is a sharing public key in base64url; half is the 30 digits made from that key alone; code is what both people's devices show for the pair, in either order.",
+  "iterations": 5200,
+  "vectors": [
+    {
+      "keys": ["AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8", "ICEiIyQlJicoKSorLC0uLzAxMjM0NTY3ODk6Ozw9Pj8"],
+      "halves": ["692070713480072665124136136167", "198965665289711424311335329651"],
+      "code": "19896 56652 89711 42431 13353 29651 69207 07134 80072 66512 41361 36167"
+    },
+    {
+      "keys": ["AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8", "__________________________________________8"],
+      "halves": ["692070713480072665124136136167", "081867594114197741735653561865"],
+      "code": "08186 75941 14197 74173 56535 61865 69207 07134 80072 66512 41361 36167"
+    }
+  ]
+}

@@ -1,0 +1,147 @@
+{
+  "description": "Byte-level behaviour a port must share with keepwell's TypeScript where the other vectors cannot see it, because TypeScript writes only canonical text. base64: what fromB64url reads each text as; hex null means it is refused. codeSpaces: every character JavaScript's \\s matches, which a pasted code or invite may hold anywhere and which is dropped before decoding. jsonNumbers: a JSON number as JavaScript's String() writes the value it parses to, which is how a MAC field holds it.",
+  "base64": [
+    {
+      "text": "QQ",
+      "hex": "41",
+      "why": "unpadded"
+    },
+    {
+      "text": "QQ==",
+      "hex": "41",
+      "why": "padded"
+    },
+    {
+      "text": "QUJD",
+      "hex": "414243",
+      "why": "no remainder"
+    },
+    {
+      "text": "QUI",
+      "hex": "4142",
+      "why": "unpadded, two bytes"
+    },
+    {
+      "text": "QUI=",
+      "hex": "4142",
+      "why": "padded, two bytes"
+    },
+    {
+      "text": "",
+      "hex": "",
+      "why": "empty"
+    },
+    {
+      "text": "a-_b",
+      "hex": "6befdb",
+      "why": "base64url alphabet"
+    },
+    {
+      "text": "a+/b",
+      "hex": "6befdb",
+      "why": "standard alphabet"
+    },
+    {
+      "text": "QR",
+      "hex": "41",
+      "why": "stray low bits in the last character are dropped"
+    },
+    {
+      "text": "QUJ",
+      "hex": "4142",
+      "why": "stray low bits, two bytes"
+    },
+    {
+      "text": "QUJ=",
+      "hex": "4142",
+      "why": "stray low bits, padded"
+    },
+    {
+      "text": "Q R",
+      "hex": "41",
+      "why": "ASCII space is skipped"
+    },
+    {
+      "text": "Q\tQ\n",
+      "hex": "41",
+      "why": "tab and line feed are skipped"
+    },
+    {
+      "text": "Q\fQ\r",
+      "hex": "41",
+      "why": "form feed and carriage return are skipped"
+    },
+    {
+      "text": "QQ=",
+      "hex": null,
+      "why": "padding that does not fill the group"
+    },
+    {
+      "text": "Q",
+      "hex": null,
+      "why": "one character left over"
+    },
+    {
+      "text": "QQ=A",
+      "hex": null,
+      "why": "padding before the end"
+    },
+    {
+      "text": "QQ===",
+      "hex": null,
+      "why": "too much padding"
+    },
+    {
+      "text": "=QQ=",
+      "hex": null,
+      "why": "padding first"
+    },
+    {
+      "text": "QUJD=",
+      "hex": null,
+      "why": "padding after a full group"
+    },
+    {
+      "text": "Q*Q",
+      "hex": null,
+      "why": "a character of neither alphabet"
+    },
+    {
+      "text": "QQ\u00a0",
+      "hex": null,
+      "why": "a no-break space is not skipped"
+    },
+    {
+      "text": "Q\u000bQ",
+      "hex": null,
+      "why": "a vertical tab is not skipped"
+    }
+  ],
+  "codeSpaces": "\t\n\u000b\f\r \u00a0\u1680\u2000\u2001\u2002\u2003\u2004\u2005\u2006\u2007\u2008\u2009\u200a\u2028\u2029\u202f\u205f\u3000\ufeff",
+  "jsonNumbers": [
+    {
+      "json": "65536",
+      "string": "65536"
+    },
+    {
+      "json": "65536.0",
+      "string": "65536"
+    },
+    {
+      "json": "1e3",
+      "string": "1000"
+    },
+    {
+      "json": "1.0",
+      "string": "1"
+    },
+    {
+      "json": "-0",
+      "string": "0"
+    },
+    {
+      "json": "1E2",
+      "string": "100"
+    }
+  ]
+}

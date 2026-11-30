@@ -1,0 +1,290 @@
+{
+  "description": "Account key ids, recovery files, pairing codes, requests and grants, as SPEC.md defines them. A port must produce these bytes from the inputs given, open the positive cases and refuse every negative one.",
+  "base32": [
+    {
+      "hex": "",
+      "code": ""
+    },
+    {
+      "hex": "00",
+      "code": "00"
+    },
+    {
+      "hex": "ff",
+      "code": "ZW"
+    },
+    {
+      "hex": "16786d4e5ef74411505152535455565758595a5b5c5d5e5f",
+      "code": "2SW6TKJYYX212M2HA99N8NAPAXC5JPJVBHENWQR"
+    },
+    {
+      "hex": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+      "code": "M2GT58X4MPKAFA59NANTSBDENW"
+    }
+  ],
+  "base32Invalid": [
+    {
+      "code": "ZZ",
+      "bytes": 1,
+      "why": "padding bits set"
+    },
+    {
+      "code": "000",
+      "bytes": 1,
+      "why": "too long"
+    },
+    {
+      "code": "0",
+      "bytes": 1,
+      "why": "too short"
+    },
+    {
+      "code": "0U",
+      "bytes": 1,
+      "why": "U is not in the alphabet"
+    }
+  ],
+  "accountKey": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+  "keyId": "b097944303fd9669dacfd1f1a6e62933",
+  "vaultKey": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+  "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+  "accountFile": {
+    "file": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "pin": null,
+      "retired": [],
+      "mac": "nOzKQiiIPu7f5Yv8VbSNe0RZz1Ud4nlPK1QXK-s4eM0"
+    },
+    "withPin": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "pin": {
+        "kdf": {
+          "alg": "argon2id",
+          "memoryKiB": 65536,
+          "iterations": 3,
+          "parallelism": 1,
+          "salt": "AAAAAAAAAAAAAAAAAAAAAA"
+        },
+        "nonce": "AAAAAAAAAAAAAAAA",
+        "sealed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+      },
+      "retired": [],
+      "mac": "ruX5eBcZZ5BPpUUNmKcyNgbQ4y41yYzJRHSEmiMJ1ls"
+    },
+    "withRetired": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "pin": null,
+      "retired": [
+        "abababababababababababababababab",
+        "cdcdcdcdcdcdcdcdcdcdcdcdcdcdcdcd"
+      ],
+      "mac": "BXBP5eKZWa64r9AB4KJ6HebCBkbylvoLanfpfiR_iY4"
+    },
+    "negative": [
+      {
+        "why": "retired edited",
+        "file": {
+          "format": 1,
+          "keyId": "b097944303fd9669dacfd1f1a6e62933",
+          "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+          "pin": null,
+          "retired": [
+            "abababababababababababababababab"
+          ],
+          "mac": "nOzKQiiIPu7f5Yv8VbSNe0RZz1Ud4nlPK1QXK-s4eM0"
+        }
+      },
+      {
+        "why": "vault id edited",
+        "file": {
+          "format": 1,
+          "keyId": "b097944303fd9669dacfd1f1a6e62933",
+          "vaultId": "00000000000000000000000000000000",
+          "pin": null,
+          "retired": [],
+          "mac": "nOzKQiiIPu7f5Yv8VbSNe0RZz1Ud4nlPK1QXK-s4eM0"
+        }
+      },
+      {
+        "why": "no MAC",
+        "file": {
+          "format": 1,
+          "keyId": "b097944303fd9669dacfd1f1a6e62933",
+          "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+          "pin": null,
+          "retired": []
+        }
+      },
+      {
+        "why": "a PIN's work factor lowered",
+        "file": {
+          "format": 1,
+          "keyId": "b097944303fd9669dacfd1f1a6e62933",
+          "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+          "pin": {
+            "kdf": {
+              "alg": "argon2id",
+              "memoryKiB": 19456,
+              "iterations": 3,
+              "parallelism": 1,
+              "salt": "AAAAAAAAAAAAAAAAAAAAAA"
+            },
+            "nonce": "AAAAAAAAAAAAAAAA",
+            "sealed": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+          },
+          "retired": [],
+          "mac": "ruX5eBcZZ5BPpUUNmKcyNgbQ4y41yYzJRHSEmiMJ1ls"
+        }
+      },
+      {
+        "why": "signed by another account key",
+        "file": {
+          "format": 1,
+          "keyId": "b097944303fd9669dacfd1f1a6e62933",
+          "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+          "pin": null,
+          "retired": [],
+          "mac": "31YSJibic_P82VHVFnc_QPVg_fWlxzm74V0uAUkNGBc"
+        }
+      }
+    ]
+  },
+  "recovery": {
+    "code": "M2GT-58X4-MPKA-FA59-NANT-SBDE-NW",
+    "nonce": "000102030405060708090a0b",
+    "file": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "nonce": "AAECAwQFBgcICQoL",
+      "sealed": "1HX2WsEEMOeVsqcWz2QarMvu8jj6A9lJjLVDUxR76wCqnshPor5ym8vbOkr3hrrF-eNfB68l8vXadP7hlDaASWnVfXQMipQQ7l5kyOsPOAI"
+    },
+    "wrongCode": "M6HA-7955-MTKT-HADA-NEPA-VBNF-P0",
+    "wrongKeyFile": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "nonce": "AAECAwQFBgcICQoL",
+      "sealed": "9FTUeeUhFsC9m40940k0g_vfwAvONu9-tIx5aChG1T-qnshPor5ym8vbOkr3hrrF-eNfB68l8vXadP7hlDaASUn01Z_Zy3Xt1KCGmEhXpwU"
+    },
+    "wrongVaultFile": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "nonce": "AAECAwQFBgcICQoL",
+      "sealed": "1HX2WsEEMOeVsqcWz2QarMvu8jj6A9lJjLVDUxR76wBqXwqMZnu0XAMS8IE7S3QKKTKN1HvwJCICrSQ6SOtelkQWq_mH9al-ZCdwSApntIc"
+    },
+    "accountKeyOnlyFile": {
+      "format": 1,
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "nonce": "AAECAwQFBgcICQoL",
+      "sealed": "1HX2WsEEMOeVsqcWz2QarMvu8jj6A9lJjLVDUxR76wBV2-pxmWLazD5FzQ5v9GZS"
+    }
+  },
+  "pairing": {
+    "requestId": "16786d4e5ef74411",
+    "secret": "505152535455565758595a5b5c5d5e5f",
+    "code": "2SW6-TKJY-YX21-2M2H-A99N-8NAP-AXC5-JPJV-BHEN-WQR",
+    "device": {
+      "kty": "OKP",
+      "crv": "X25519",
+      "d": "YGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn8",
+      "x": "Z13VdO13iTELPS52gfN5C0ZsdzsVIf7PNld5WDcepS8"
+    },
+    "ephemeral": {
+      "kty": "OKP",
+      "crv": "X25519",
+      "d": "gIGCg4SFhoeIiYqLjI2Oj5CRkpOUlZaXmJmam5ydnp8",
+      "x": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0"
+    },
+    "request": {
+      "format": 2,
+      "requestId": "16786d4e5ef74411",
+      "devicePub": "Z13VdO13iTELPS52gfN5C0ZsdzsVIf7PNld5WDcepS8",
+      "deviceName": "Joe's\niPad",
+      "createdAt": 1767225600000,
+      "mac": "c7s1r8Pd35usLaeRhmMVuodyDV5R-eI1VBSRVlaHjvc"
+    },
+    "grant": {
+      "format": 2,
+      "requestId": "16786d4e5ef74411",
+      "keyId": "b097944303fd9669dacfd1f1a6e62933",
+      "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+      "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+      "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+      "mac": "GUqlNXOE_2d-o71Lvt2pS78piCiudARii3MGdUvwelI"
+    },
+    "negative": {
+      "forgedMac": {
+        "format": 2,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+        "mac": "Wu1kGt-9I3CQTx2yIzqBZi3Y02edlLEtGvDDu4W5Gmg"
+      },
+      "otherRequest": {
+        "format": 2,
+        "requestId": "0000000000000000",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+        "mac": "GUqlNXOE_2d-o71Lvt2pS78piCiudARii3MGdUvwelI"
+      },
+      "flippedSealed": {
+        "format": 2,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "AEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+        "mac": "GUqlNXOE_2d-o71Lvt2pS78piCiudARii3MGdUvwelI"
+      },
+      "olderFormat": {
+        "format": 1,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+        "mac": "GUqlNXOE_2d-o71Lvt2pS78piCiudARii3MGdUvwelI"
+      },
+      "signedWrongKeyId": {
+        "format": 2,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "00000000000000000000000000000000",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGVZTkumQQtdG3g7_BdYFxkk_3giHOO0JkHc96X-TwRPqvUY7AvdXMNCgm1mLSO-dA",
+        "mac": "YhgHM2Z1GVpBP2s2XxEWF2QFXqbvQ4buzVYaq4-7nps"
+      },
+      "signedWrongVault": {
+        "format": 2,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzGqWwQSoj4UTFrW2sRuUm1UvNPNpFik-bEgVfuz2h4wHgFG9sttQlGNX6UO4bzvMKY",
+        "mac": "y5Q4TytVpGVOOpUkZ26AVTQm9aXCXCj7Au8tQu-SCwU"
+      },
+      "accountKeyOnly": {
+        "format": 2,
+        "requestId": "16786d4e5ef74411",
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "iEBTxI9uSfR9XXtOKMzOaPl7P3UsXwHKhYh9Ox7_ZzHP-1IdRVBoDZrsvl2hwgc4",
+        "mac": "KUiSptSsxQrm8AEZ9jIf0HmRa_E1xDaFjJGEnd7zyK4"
+      }
+    }
+  }
+}

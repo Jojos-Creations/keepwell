@@ -1,0 +1,169 @@
+{
+  "description": "Account files holding the vault, as SPEC.md defines them. A port must open the good file's PIN wrap with the PIN and the account key, and refuse every negative case for the reason given.",
+  "accountKey": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+  "keyId": "b097944303fd9669dacfd1f1a6e62933",
+  "vaultKey": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+  "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+  "pin": "café",
+  "pinDecomposed": "café",
+  "wrongPin": "cafe",
+  "salt": "707172737475767778797a7b7c7d7e7f",
+  "nonce": "303132333435363738393a3b",
+  "params": {
+    "memoryKiB": 19456,
+    "iterations": 2,
+    "parallelism": 1
+  },
+  "file": {
+    "format": 1,
+    "keyId": "b097944303fd9669dacfd1f1a6e62933",
+    "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+    "pin": {
+      "kdf": {
+        "alg": "argon2id",
+        "memoryKiB": 19456,
+        "iterations": 2,
+        "parallelism": 1,
+        "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+      },
+      "nonce": "MDEyMzQ1Njc4OTo7",
+      "sealed": "HOs_bCECsgRg_t-D0IimgMUTgKWFWRLnWufWTQ9AiqprV8TvvgkCFcI3QKFRDTrX"
+    },
+    "retired": [],
+    "mac": "popaofV70WNgwfl1BRLbpYe-dvLMRelmbCJvsZ6c-3o"
+  },
+  "negative": [
+    {
+      "why": "work factors lowered by someone without the account key",
+      "code": "unreadable",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 19456,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "SMK9WU_7dAWaYDswXi3zCNO6PwPHBUoT4b8eMK62KcpmmKTjz1m2YGStNso19AaI"
+        },
+        "retired": [],
+        "mac": "aMlt6a5SKv9TgZGy1bOO1E2hmH6nBqT0J3-kbPCU94U"
+      }
+    },
+    {
+      "why": "PIN work factors below the floor",
+      "code": "unreadable",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 8192,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "wXpDPtWlm6UbVfVwmBBo8ijJxvA_HIl179AL9esVQRoMq027n95Oaqg5uEyOxPYd"
+        },
+        "retired": [],
+        "mac": "JvOVWYXJocpFEwpo56p_60gp9h8e1HmSvAblSaorFe0"
+      }
+    },
+    {
+      "why": "PIN work factors above the cap",
+      "code": "unreadable",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 1048576,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "HOs_bCECsgRg_t-D0IimgMUTgKWFWRLnWufWTQ9AiqprV8TvvgkCFcI3QKFRDTrX"
+        },
+        "retired": [],
+        "mac": "ViAbKLfMqoYwiJQGkX76dnG8Gb4gx0WqDfiB2DaI6h0"
+      }
+    },
+    {
+      "why": "sealed for another account key id",
+      "code": "wrong-code",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 19456,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "HOs_bCECsgRg_t-D0IimgMUTgKWFWRLnWufWTQ9AiqreCDz3hCV-AuJfiQKoHUbo"
+        },
+        "retired": [],
+        "mac": "Dqs10cgLzrDq9l5FA46VdazreiY-Yp7YdG4MVWK_fQk"
+      }
+    },
+    {
+      "why": "PIN key mixed with another account key",
+      "code": "wrong-code",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 19456,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "0YJowEYt9XXuWGJGWlH2Lb428fDjEq5nKcBEaYbqUQTt7YgkZiMoUqOH4Mupm9jI"
+        },
+        "retired": [],
+        "mac": "1QUjT7Baw4fgjcS9MqPqTlIQniZkD_jfGODXTI4u2NM"
+      }
+    },
+    {
+      "why": "a sealed key whose id is not the vault id",
+      "code": "wrong-code",
+      "file": {
+        "format": 1,
+        "keyId": "b097944303fd9669dacfd1f1a6e62933",
+        "vaultId": "ab8e1a050ecd1d01fa1b3a21ee8b67ea",
+        "pin": {
+          "kdf": {
+            "alg": "argon2id",
+            "memoryKiB": 19456,
+            "iterations": 2,
+            "parallelism": 1,
+            "salt": "cHFyc3R1dnd4eXp7fH1-fw"
+          },
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "3Cr9r-XHdMOoNxVIHEVoTxXCUnZRjMQwgj4MltOdVHW5utW20L0eYJl9rG49fmsO"
+        },
+        "retired": [],
+        "mac": "5DckIVgH6-o1x8GIfno9oNYq7c7HxU_Njl7sPzfqxYc"
+      }
+    }
+  ]
+}

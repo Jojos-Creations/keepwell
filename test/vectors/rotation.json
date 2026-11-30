@@ -1,0 +1,248 @@
+{
+  "description": "Rotation files as SPEC.md \"Rotation\" defines them: a handover sealed from a sender device to a receiving device, the retired keys file, and a roster entry carrying a device key. A port must produce these bytes from the inputs given, open the positive cases and refuse every negative one.",
+  "oldAccountKey": "202122232425262728292a2b2c2d2e2f303132333435363738393a3b3c3d3e3f",
+  "oldVaultKey": "c0c1c2c3c4c5c6c7c8c9cacbcccdcecfd0d1d2d3d4d5d6d7d8d9dadbdcdddedf",
+  "newAccountKey": "404142434445464748494a4b4c4d4e4f505152535455565758595a5b5c5d5e5f",
+  "newVaultKey": "e0e1e2e3e4e5e6e7e8e9eaebecedeeeff0f1f2f3f4f5f6f7f8f9fafbfcfdfeff",
+  "handover": {
+    "device": {
+      "kty": "OKP",
+      "crv": "X25519",
+      "d": "YGFiY2RlZmdoaWprbG1ub3BxcnN0dXZ3eHl6e3x9fn8",
+      "x": "Z13VdO13iTELPS52gfN5C0ZsdzsVIf7PNld5WDcepS8"
+    },
+    "sender": {
+      "kty": "OKP",
+      "crv": "X25519",
+      "d": "aAeT51yuB9HKWH554veQn5RUuNKmVvJycGq5iBXuk1k",
+      "x": "IEgYBOkJAyKh4HYx2lzz93VdgJeimb28Jkph4y7jRz4"
+    },
+    "ephemeral": {
+      "kty": "OKP",
+      "crv": "X25519",
+      "d": "gIGCg4SFhoeIiYqLjI2Oj5CRkpOUlZaXmJmam5ydnp8",
+      "x": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0"
+    },
+    "vaultNonce": "202122232425262728292a2b",
+    "file": {
+      "format": 2,
+      "deviceId": "phone0000000000a",
+      "from": "mac00000000000ab",
+      "revoked": [
+        "ipad000000000abc"
+      ],
+      "unreached": [
+        "watch00000000abc"
+      ],
+      "keyId": "15fc99b84e1528cb984f4394337df24f",
+      "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+      "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+      "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+    },
+    "negative": {
+      "another device": {
+        "format": 2,
+        "deviceId": "tablet000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [
+          "watch00000000abc"
+        ],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "revoked list edited": {
+        "format": 2,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [],
+        "unreached": [
+          "watch00000000abc"
+        ],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "unreached list edited": {
+        "format": 2,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "unreached list added to": {
+        "format": 2,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [
+          "watch00000000abc",
+          "mac00000000000ab"
+        ],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "key id edited": {
+        "format": 2,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [
+          "watch00000000abc"
+        ],
+        "keyId": "00000000000000000000000000000000",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "ciphertext edited": {
+        "format": 2,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [
+          "watch00000000abc"
+        ],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "Aa4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      },
+      "older format": {
+        "format": 1,
+        "deviceId": "phone0000000000a",
+        "from": "mac00000000000ab",
+        "revoked": [
+          "ipad000000000abc"
+        ],
+        "unreached": [
+          "watch00000000abc"
+        ],
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "ephemeral": "ST6C_HRGSlkmiBdiPSBTxeuOLMSpiLT-4XnsawENUx0",
+        "sealed": "ta4VX_BINGwUG4tREkWMAO03z9aueNcHuObwkYn2eWAMmgIwdZ_9eu1mrYNBLpMLUJ_ONe6PlBFZcDuGfcWI08GJzVxV5GAkrI8Vjrh92UCtfLfKHPbYxv_LxA1m234kW7b9VD7SRE5M4ep6"
+      }
+    }
+  },
+  "retired": {
+    "nonces": [
+      "303132333435363738393a3b",
+      "3c3d3e3f4041424344454647",
+      "505152535455565758595a5b"
+    ],
+    "lockedFiles": [
+      "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    ],
+    "file": {
+      "format": 1,
+      "keyId": "15fc99b84e1528cb984f4394337df24f",
+      "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+      "retired": [
+        "b097944303fd9669dacfd1f1a6e62933"
+      ],
+      "accounts": {
+        "nonce": "MDEyMzQ1Njc4OTo7",
+        "sealed": "RWAVU1uO1-W58avHYvToieP2yJ6HJ93EepNR99VqU4UrirQv0vqo02B7UZ-smFkH"
+      },
+      "vaults": {
+        "nonce": "PD0-P0BBQkNERUZH",
+        "sealed": "-M5jBsoN2VryZlj9i9NtNckIM8D5BYABg3V7ZfnRX1NzcLC4QtxEZioUllobGOPs"
+      },
+      "files": {
+        "nonce": "UFFSU1RVVldYWVpb",
+        "sealed": "zFxnQfHnkDB0G-npNWDLCQ6eE_zaaCH-iKwCfXcy3KmzElf1IHORaUBTquO1atS6"
+      }
+    },
+    "negative": {
+      "ids edited": {
+        "format": 1,
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "retired": [
+          "00000000000000000000000000000000"
+        ],
+        "accounts": {
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "RWAVU1uO1-W58avHYvToieP2yJ6HJ93EepNR99VqU4UrirQv0vqo02B7UZ-smFkH"
+        },
+        "vaults": {
+          "nonce": "PD0-P0BBQkNERUZH",
+          "sealed": "-M5jBsoN2VryZlj9i9NtNckIM8D5BYABg3V7ZfnRX1NzcLC4QtxEZioUllobGOPs"
+        },
+        "files": {
+          "nonce": "UFFSU1RVVldYWVpb",
+          "sealed": "zFxnQfHnkDB0G-npNWDLCQ6eE_zaaCH-iKwCfXcy3KmzElf1IHORaUBTquO1atS6"
+        }
+      },
+      "files edited": {
+        "format": 1,
+        "keyId": "15fc99b84e1528cb984f4394337df24f",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "retired": [
+          "b097944303fd9669dacfd1f1a6e62933"
+        ],
+        "accounts": {
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "RWAVU1uO1-W58avHYvToieP2yJ6HJ93EepNR99VqU4UrirQv0vqo02B7UZ-smFkH"
+        },
+        "vaults": {
+          "nonce": "PD0-P0BBQkNERUZH",
+          "sealed": "-M5jBsoN2VryZlj9i9NtNckIM8D5BYABg3V7ZfnRX1NzcLC4QtxEZioUllobGOPs"
+        },
+        "files": {
+          "nonce": "UFFSU1RVVldYWVpb",
+          "sealed": "AFxnQfHnkDB0G-npNWDLCQ6eE_zaaCH-iKwCfXcy3KmzElf1IHORaUBTquO1atS6"
+        }
+      },
+      "another key id": {
+        "format": 1,
+        "keyId": "00000000000000000000000000000000",
+        "vaultId": "ef2ab22ceb4c8ee89855b6ff22c64ba4",
+        "retired": [
+          "b097944303fd9669dacfd1f1a6e62933"
+        ],
+        "accounts": {
+          "nonce": "MDEyMzQ1Njc4OTo7",
+          "sealed": "RWAVU1uO1-W58avHYvToieP2yJ6HJ93EepNR99VqU4UrirQv0vqo02B7UZ-smFkH"
+        },
+        "vaults": {
+          "nonce": "PD0-P0BBQkNERUZH",
+          "sealed": "-M5jBsoN2VryZlj9i9NtNckIM8D5BYABg3V7ZfnRX1NzcLC4QtxEZioUllobGOPs"
+        },
+        "files": {
+          "nonce": "UFFSU1RVVldYWVpb",
+          "sealed": "zFxnQfHnkDB0G-npNWDLCQ6eE_zaaCH-iKwCfXcy3KmzElf1IHORaUBTquO1atS6"
+        }
+      }
+    }
+  },
+  "rosterEntry": {
+    "format": 1,
+    "deviceId": "phone0000000000a",
+    "name": "Phone",
+    "pairedAt": 1767225600000,
+    "mac": "8rwt4pE4xRQMNoE2n2q8l1jaAXwnP-eBNUD2mler_xU",
+    "pub": "Z13VdO13iTELPS52gfN5C0ZsdzsVIf7PNld5WDcepS8",
+    "keyMac": "Bf_MCmTi0wpYg-nB7SoUEUGjCeIpsdQEVegrYoRlwmU"
+  }
+}

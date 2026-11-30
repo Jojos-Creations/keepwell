@@ -1,0 +1,52 @@
+{
+  "description": "Stream chunk names and the encrypted chunk envelope, as SPEC.md defines them. A port must produce exactly these bytes from the key, nonce and device given, must open the version 1 envelope as an older writer made it, and must refuse to open each tampered envelope.",
+  "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "nonce": "000102030405060708090a0b",
+  "device": "dev1",
+  "folders": [
+    {
+      "stream": "history",
+      "device": "Ab3_x-Q",
+      "folder": "streams/history/ab3_x-q/"
+    },
+    {
+      "stream": "Work Notes",
+      "device": "dev1",
+      "folder": "streams/%57ork%20%4Eotes/dev1/"
+    },
+    {
+      "stream": "tabs_v2.log",
+      "device": "dev1",
+      "folder": "streams/tabs%5Fv2%2Elog/dev1/"
+    }
+  ],
+  "chunks": [
+    {
+      "stream": "history",
+      "kind": "incremental",
+      "content": "{\"url\":\"https://example.com/\",\"at\":1767225600000}\n",
+      "plainHash": "e66c83f605077623e52b3c2ddfd0d1f807d1a322f8f8336f3173c51805f57f0e",
+      "keyedHash": "61308046ca716b56dde9f7a4257e563f579fbe93e5dd4ec57c3d72ac37ffa355",
+      "envelope": "4b575302000102030405060708090a0b2c8b715d159795b08701d5b28dbd38232c401029236a6e44f9e89882c5c246d8074bcbb1f35cb26ab7c09d5cd04a7e8d68df7da9e69adf94e5fbf409dec31b832fe0",
+      "unboundEnvelope": "4b575301000102030405060708090a0b2c8b715d159795b08701d5b28dbd38232c401029236a6e44f9e89882c5c246d8074bcbb1f35cb26ab7c09d5cd04a7e8d68df1f466489419003e2729313287f2b551a"
+    },
+    {
+      "stream": "Work Notes",
+      "kind": "snapshot",
+      "content": "snapshot body",
+      "plainHash": "52eaf486b0c1ddc342440c91b4c9b8fd05bc5d09b76560663ebb7f1e6a51f37f",
+      "keyedHash": "73869baa798e37d318216069d37b45b191b3b252f08cd9f4972e849023aba4cd",
+      "envelope": "4b575302000102030405060708090a0b24c7655f0addc0e6cf17cea687d96f823df1df33b0801aba8dc4e7f2c5",
+      "unboundEnvelope": "4b575301000102030405060708090a0b24c7655f0addc0e6cf17cea687a8ec62e9f82da99628839dd3a64e7888"
+    },
+    {
+      "stream": "history",
+      "kind": "incremental",
+      "content": "",
+      "plainHash": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "keyedHash": "ba2682d95ff1465540b67580fa24da57e0fc3b4f9dacc08fb3c964fd47c4e21c",
+      "envelope": "4b575302000102030405060708090a0bcfd0025202b18320dc813b3c171b9087",
+      "unboundEnvelope": "4b575301000102030405060708090a0bb2840618619f08e458e2c9a003d883d8"
+    }
+  ]
+}

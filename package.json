@@ -1,0 +1,119 @@
+{
+  "name": "@jojos-creations/keepwell",
+  "version": "0.15.0",
+  "description": "Keep an app's documents in the user's own drive, one plain file each, or sealed in Tiamat Drive.",
+  "license": "MPL-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jojos-Creations/keepwell.git"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./lock": {
+      "types": "./dist/lock.d.ts",
+      "import": "./dist/lock.js"
+    },
+    "./pin-screen": {
+      "types": "./dist/pinScreen.d.ts",
+      "import": "./dist/pinScreen.js"
+    },
+    "./node": {
+      "types": "./dist/node.d.ts",
+      "import": "./dist/node.js"
+    },
+    "./phone": {
+      "types": "./dist/phone.d.ts",
+      "import": "./dist/phone.js"
+    }
+  },
+  "bin": {
+    "keepwell-home": "./dist/homeCli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "DESIGN.md",
+    "SPEC.md",
+    "CHANGELOG.md",
+    "docs/threat-model.md",
+    "docs/audits",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "node --import tsx --test test/*.test.ts",
+    "lint": "biome lint --error-on-warnings .",
+    "check:home": "node --import tsx test/real/homeCheck.ts",
+    "check:live": "node --import tsx test/live/smoke.ts",
+    "check:faults": "node --import tsx test/fault/faults.ts",
+    "fuzz": "node --import tsx test/fuzz/run.ts"
+  },
+  "devDependencies": {
+    "@automerge/automerge": "^3.5.0",
+    "@automerge/automerge-repo": "^2.5.6",
+    "@biomejs/biome": "2.5.15",
+    "@jazzer.js/core": "4.0.0",
+    "@types/jsdom": "30.0.0",
+    "@types/node": "^22.10.0",
+    "@types/write-file-atomic": "4.0.3",
+    "bonjour-service": "^1.4.4",
+    "esbuild": "0.28.2",
+    "fast-check": "4.11.0",
+    "hash-wasm": "4.12.0",
+    "jsdom": "31.0.1",
+    "keepwell-0.1.0": "npm:@jojos-creations/keepwell@0.1.0",
+    "keepwell-0.10.0": "npm:@jojos-creations/keepwell@0.10.0",
+    "keepwell-0.11.0": "npm:@jojos-creations/keepwell@0.11.0",
+    "keepwell-0.12.0": "npm:@jojos-creations/keepwell@0.12.0",
+    "keepwell-0.13.0": "npm:@jojos-creations/keepwell@0.13.0",
+    "keepwell-0.14.0": "npm:@jojos-creations/keepwell@0.14.0",
+    "keepwell-0.2.0": "npm:@jojos-creations/keepwell@0.2.0",
+    "keepwell-0.3.0": "npm:@jojos-creations/keepwell@0.3.0",
+    "keepwell-0.4.0": "npm:@jojos-creations/keepwell@0.4.0",
+    "keepwell-0.4.1": "npm:@jojos-creations/keepwell@0.4.1",
+    "keepwell-0.4.2": "npm:@jojos-creations/keepwell@0.4.2",
+    "keepwell-0.5.0": "npm:@jojos-creations/keepwell@0.5.0",
+    "keepwell-0.6.0": "npm:@jojos-creations/keepwell@0.6.0",
+    "keepwell-0.7.0": "npm:@jojos-creations/keepwell@0.7.0",
+    "keepwell-0.8.0": "npm:@jojos-creations/keepwell@0.8.0",
+    "keepwell-0.9.0": "npm:@jojos-creations/keepwell@0.9.0",
+    "multicast-dns": "^7.2.5",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "werift": "^0.27.0"
+  },
+  "dependencies": {
+    "@hpke/core": "1.9.0",
+    "@noble/ciphers": "2.4.0",
+    "@noble/hashes": "2.4.0",
+    "@scure/base": "2.4.0",
+    "oauth4webapi": "3.8.9",
+    "write-file-atomic": "7.0.1"
+  },
+  "peerDependencies": {
+    "bonjour-service": "^1.4.4"
+  },
+  "peerDependenciesMeta": {
+    "bonjour-service": {
+      "optional": true
+    }
+  },
+  "overrides": {
+    "uuid": "^11.1.1"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "cbor-extract": false,
+    "fsevents": false
+  }
+}

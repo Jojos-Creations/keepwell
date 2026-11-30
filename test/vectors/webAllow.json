@@ -1,0 +1,94 @@
+{
+  "description": "Web allow (SPEC.md \"Web allow\"). pageSeed is the 32 byte seed the page derives its one-time key pair from (RFC 9180 DeriveKeyPair); code is the QR text it shows. A port must read the code, make a grant that opens with the seed, and treat each bad grant below as not opening.",
+  "pageSeed": "0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f0f",
+  "requestId": "00112233445566778899aabbccddeeff",
+  "secret": "a0a1a2a3a4a5a6a7a8a9aaabacadaeaf",
+  "accountId": "acct-7f3a",
+  "filesKey": "c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0c0",
+  "code": "tw1.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK2urw",
+  "macInfo": "keepwell web-allow v1 mac",
+  "grant": {
+    "v": 1,
+    "accountId": "acct-7f3a",
+    "enc": "5nBTUBjQsUmnf37oLYOSpP0V472cxcLxFWgY7BTu7xY",
+    "sealed": "q8e6rg6acJA3gIJrSmS0LeVh7U3bubTO6QMGnx462OdY---zvF-VZvW9Ngpt7p0b",
+    "mac": "n1qUXZCgiN938HWJyHhI0nwB5qz911H38JTIgLldl3o"
+  },
+  "badGrants": [
+    {
+      "why": "tag from another secret",
+      "grant": {
+        "v": 1,
+        "accountId": "acct-7f3a",
+        "enc": "5nBTUBjQsUmnf37oLYOSpP0V472cxcLxFWgY7BTu7xY",
+        "sealed": "q8e6rg6acJA3gIJrSmS0LeVh7U3bubTO6QMGnx462OdY---zvF-VZvW9Ngpt7p0b",
+        "mac": "6tqyYFGFfdjrHsi0TjuZDdiGGUssZoMHdNz1uTRUuAY"
+      }
+    },
+    {
+      "why": "account id changed, tag recomputed by someone who knows the secret, seal bound to the old account",
+      "grant": {
+        "v": 1,
+        "accountId": "acct-other",
+        "enc": "5nBTUBjQsUmnf37oLYOSpP0V472cxcLxFWgY7BTu7xY",
+        "sealed": "q8e6rg6acJA3gIJrSmS0LeVh7U3bubTO6QMGnx462OdY---zvF-VZvW9Ngpt7p0b",
+        "mac": "BGrIHaCKIgGgnxsFWB05QqMD8_xCm9qviCYb1LGLIG0"
+      }
+    },
+    {
+      "why": "account id changed, old tag",
+      "grant": {
+        "v": 1,
+        "accountId": "acct-other",
+        "enc": "5nBTUBjQsUmnf37oLYOSpP0V472cxcLxFWgY7BTu7xY",
+        "sealed": "q8e6rg6acJA3gIJrSmS0LeVh7U3bubTO6QMGnx462OdY---zvF-VZvW9Ngpt7p0b",
+        "mac": "n1qUXZCgiN938HWJyHhI0nwB5qz911H38JTIgLldl3o"
+      }
+    },
+    {
+      "why": "empty account id",
+      "grant": {
+        "v": 1,
+        "accountId": "",
+        "enc": "5nBTUBjQsUmnf37oLYOSpP0V472cxcLxFWgY7BTu7xY",
+        "sealed": "q8e6rg6acJA3gIJrSmS0LeVh7U3bubTO6QMGnx462OdY---zvF-VZvW9Ngpt7p0b",
+        "mac": "n1qUXZCgiN938HWJyHhI0nwB5qz911H38JTIgLldl3o"
+      }
+    }
+  ],
+  "codes": [
+    {
+      "text": "tw1.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK2urw",
+      "result": "ok",
+      "requestId": "00112233445566778899aabbccddeeff"
+    },
+    {
+      "text": "tw2.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK2urw",
+      "result": "update-needed"
+    },
+    {
+      "text": "tw0.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK2urw",
+      "result": "bad-scan"
+    },
+    {
+      "text": "tw1.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "result": "ok-shape"
+    },
+    {
+      "text": "tw1.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK",
+      "result": "bad-scan"
+    },
+    {
+      "text": "TW1.ABEIM0RVZNEIMAQ7ZN3U_YYF09MXFZZK3MHLMCEUV4WC-_BXVMK3PV9-LGPAUHDWOKGIO6SLPQEOQAQRRK2URW",
+      "result": "bad-scan"
+    },
+    {
+      "text": "https://example.com/tw1.ABEiM0RVZneImaq7zN3u_yYF09mxFZzK3MhLMceuV4Wc-_bXvmk3pV9-lgpAUhdwoKGio6SlpqeoqaqrrK2urw",
+      "result": "bad-scan"
+    },
+    {
+      "text": "",
+      "result": "bad-scan"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "note": "An admin (devA) signs a policy. The signature is ECDSA, so a reader verifies it and does not reproduce it; it is over the policy string's exact bytes.",
+  "signingKey": "BIbrerUbyoRn8iU1aXgpgm3oLsa1ykEx61h8GjZyXmYdKJV0uCGvhSXr4AegX7whOGZwd8B9-eTS4EbZ9CKDnOo",
+  "path": "members/policy.devA.json",
+  "file": {
+    "format": 1,
+    "group": "g-vector",
+    "version": 1767225600000,
+    "by": "devA",
+    "policy": "{\"memberDays\":30,\"placement\":{\"on\":\"every-device\"},\"areas\":{\"photos\":{\"on\":\"spread\",\"copies\":2}}}",
+    "signature": "6Rs93r3CRq9W8SGt6Ik2MljnToCdy5A3p98u80fTQWFF_rHo6gs9AxFU5iejVymu4gmkmfYe8OC2G1V6jW7cug"
+  }
+}

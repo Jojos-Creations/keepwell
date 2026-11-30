@@ -1,0 +1,14 @@
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "cross-language crypto test vectors"
+paths = ['''^test/vectors/''']
+
+[[allowlists]]
+description = "CryptoKit type names read as key assignments"
+regexes = ['''^Curve25519\.(KeyAgreement|Signing)\.PrivateKey$''']
+
+[[allowlists]]
+description = "X25519 and Ed25519 public keys in SPKI form are not secrets"
+regexes = ['''^MCowBQYDK2V[uw]AyEA[A-Za-z0-9+/]{43}=$''']

@@ -1,0 +1,66 @@
+{
+  "note": "An admin (devA) signs a rule and a key for the area \"reports\"; the key is sealed to devB and kept from devC on any member record numbered under 1767225500000. Signatures are ECDSA, so a reader verifies them and does not reproduce them. boxIkm gives devB's X25519 key pair by RFC 9180 DeriveKeyPair.",
+  "signingKey": "BKb78wDry5zyVtJQUXENE1lmaHGf3I42mh4PcjBbBDTJgWcSbZh5IZ1FSa10yXvRuWfMBmIyFnKeFe9kB0f9-GA",
+  "boxIkm": "0707070707070707070707070707070707070707070707070707070707070707",
+  "key": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "keyId": "0c9371f6be11799637a6b2729a02143f",
+  "earlier": [
+    {
+      "generation": 1767000000000,
+      "key": "fffefdfcfbfaf9f8f7f6f5f4f3f2f1f0efeeedecebeae9e8e7e6e5e4e3e2e1e0"
+    }
+  ],
+  "rule": {
+    "path": "areas/reports/rule.devA.json",
+    "file": {
+      "format": 1,
+      "group": "g-vector",
+      "area": "reports",
+      "reads": "admin",
+      "version": 1767225600000,
+      "by": "devA",
+      "signature": "Pne4azrMa0aKctH2yKLCz_JAajznqzGOHIXTu_MOho5hnOYEmBC28Q1j_2qI1Uj1WtKqYuDFCGwQJd7031jvLA"
+    }
+  },
+  "record": {
+    "path": "areas/reports/key-1767225600000.json",
+    "file": {
+      "format": 1,
+      "group": "g-vector",
+      "area": "reports",
+      "generation": 1767225600000,
+      "reads": "admin",
+      "keyId": "0c9371f6be11799637a6b2729a02143f",
+      "earlier": {
+        "nonce": "CQkJCQkJCQkJCQkJ",
+        "sealed": "-X8Xxgc2QXkMf1mmWYqYfM6riVAqTvZqUwAeh87fUr9cfTocMmYtkmb7Onos9EKeLHmcIgcdVrI"
+      },
+      "without": [
+        {
+          "deviceId": "devC",
+          "below": 1767225500000
+        }
+      ],
+      "by": "devA",
+      "signature": "RbA7mS--QSnj_6wn9KjIFe9a5W11WEA-HgyrQLfZ0Mkuj3IdnZQPbzpBPaOTuJB7RvjpbiDHKpjX-94Xg3bsbg"
+    }
+  },
+  "box": {
+    "path": "areas/box-devB.json",
+    "file": {
+      "format": 1,
+      "group": "g-vector",
+      "deviceId": "devB",
+      "pub": "X9R2M7XkP8p7rRv75CT-rLF12dTUow8Wbb0wY28LRGs",
+      "signature": "0iufSotWdoYg2kyvNQV-huI-uQ0M4iEGZ3u7FBZxBT-UVtgqNcwuC8WXqGD0bIGNzNQSRcBzG-isH-bOiG6maQ"
+    }
+  },
+  "grant": {
+    "path": "areas/reports/to-1767225600000.devB.json",
+    "file": {
+      "format": 1,
+      "ephemeral": "DOTxWYeBAVsCmPfDjL2fgJUB0kqQJMBnnMPgk1N5pmY",
+      "sealed": "m_1d0hYQvPjqLszCJneOoDpRk_qHwWTd3iLq6Nnye0wgyAsHEciaYpWhTuXXnj71"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "fileKey": "000102030405060708090a0b0c0d0e0f101112131415161718191a1b1c1d1e1f",
+  "fileId": "00112233445566778899aabbccddeeff",
+  "version": "ffeeddccbbaa99887766554433221100",
+  "size": 65546,
+  "chunkSize": 65536,
+  "plaintext": "(i * 7) & 0xff",
+  "keyId": "8314809906a20a4602c42db8ec394d9c",
+  "tags": [
+    "1b01c943ecf1d8d04be7c0364b02da62",
+    "7893719d2f2b19a72daee66d083bd514"
+  ]
+}

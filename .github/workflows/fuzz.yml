@@ -1,0 +1,32 @@
+name: Fuzz
+
+# Coverage-guided fuzzing of every decoder that reads bytes from a store or the network (`npm run fuzz`), weekly and
+# by hand. Actions minutes on this repository are budgeted, so each target runs 50 seconds, two at a time, which keeps
+# the whole job near eight billed minutes. A finding prints its input as base64 in the log; once fixed, the input
+# belongs in test/fuzz/regressions.
+on:
+  schedule:
+    - cron: '41 4 * * 2'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: fuzz
+  cancel-in-progress: false
+
+jobs:
+  fuzz:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: npm ci
+      - run: npm run fuzz -- --seconds 50 --jobs 2
